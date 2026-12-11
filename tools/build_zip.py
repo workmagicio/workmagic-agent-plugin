@@ -25,7 +25,12 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DIST = ROOT / "dist"
 PLUGINS = ROOT / "plugins"
 
-COMMON = ["README.md", "LICENSE", "skills", "assets"]
+# Only the icon ships. Other images (hero, social-preview, workmagic-logo) are
+# repo/README decoration, not referenced by any manifest, and the directory's
+# automated review rejects raster images it can't verify ("images that can't be
+# checked"). README points at an absolute raw URL for its hero, so the bundle
+# needs no decorative binaries. Source assets/ stays intact in the repo.
+COMMON = ["README.md", "LICENSE", "skills", "assets/logo.png"]
 TARGETS = {
     "chatgpt": ["plugin.json", "mcp.json"],
     "claude": [".claude-plugin/plugin.json", ".mcp.json"],
