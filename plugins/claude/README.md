@@ -1,7 +1,7 @@
 # WorkMagic for AI assistants
 
 <p align="center">
-  <img src="assets/hero.png" alt="WorkMagic for AI assistants — multi-touch attribution, incrementality and MMM in Claude, ChatGPT, Codex, Cursor, Copilot and Gemini" width="900">
+  <img src="https://raw.githubusercontent.com/workmagicio/workmagic-agent-plugin/main/assets/hero.png" alt="WorkMagic for AI assistants — multi-touch attribution, incrementality and MMM in Claude, ChatGPT, Codex, Cursor, Copilot and Gemini" width="900">
 </p>
 
 **Ask your marketing measurement data anything — in Claude, ChatGPT, Codex, Cursor, Copilot or Gemini.**
